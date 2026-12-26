@@ -16,6 +16,7 @@ maintained and widely used in industry or research.
 - [Portfolio analytics & performance](#portfolio-analytics--performance)
 - [Systematic trading frameworks](#systematic-trading-frameworks)
 - [Technical analysis](#technical-analysis)
+- [Options](#options)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -120,6 +121,14 @@ maintained and widely used in industry or research.
 | [ta4j/ta4j](https://github.com/ta4j/ta4j) | Java | Technical analysis for the JVM |
 | [cinar/indicator](https://github.com/cinar/indicator) | Go | Indicators and backtesting in Go |
 | [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet) | C# | Indicators for .NET |
+
+## Options
+| Project | Language | What it is for |
+|---|---|---|
+| [ArturSepp/StochVolModels](https://github.com/ArturSepp/StochVolModels) | Python | Stochastic-volatility option pricing |
+| [goldspanlabs/optopsy](https://github.com/goldspanlabs/optopsy) | Python | Options strategy research and backtests |
+| [rgaveiga/optionlab](https://github.com/rgaveiga/optionlab) | Python | Evaluating multi-leg option strategies |
+| [brndnmtthws/thetagang](https://github.com/brndnmtthws/thetagang) | Python | Automated options wheel on Interactive Brokers |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
