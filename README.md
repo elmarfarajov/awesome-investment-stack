@@ -13,6 +13,11 @@ maintained and widely used in industry or research.
 - [Econometrics & causal inference](#econometrics--causal-inference)
 - [Market data & storage](#market-data--storage)
 - [Derivatives & fixed income](#derivatives--fixed-income)
+- [Portfolio analytics & performance](#portfolio-analytics--performance)
+- [Systematic trading frameworks](#systematic-trading-frameworks)
+- [Technical analysis](#technical-analysis)
+- [Options](#options)
+- [Visualisation & dashboards](#visualisation--dashboards)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -88,6 +93,52 @@ maintained and widely used in industry or research.
 | [OpenSourceRisk/Engine](https://github.com/OpenSourceRisk/Engine) | C++ | ORE: XVA, VaR and exposure on top of QuantLib |
 | [google/tf-quant-finance](https://github.com/google/tf-quant-finance) | Python | GPU-accelerated pricing, Monte Carlo and PDEs |
 | [vollib/py_vollib](https://github.com/vollib/py_vollib) | Python | Black-Scholes implied volatility and Greeks |
+
+## Portfolio analytics & performance
+| Project | Language | What it is for |
+|---|---|---|
+| [stefan-jansen/pyfolio-reloaded](https://github.com/stefan-jansen/pyfolio-reloaded) | Python | Portfolio performance and risk tear sheets |
+| [stefan-jansen/empyrical-reloaded](https://github.com/stefan-jansen/empyrical-reloaded) | Python | Sharpe, drawdown and other risk/return metrics |
+| [stefan-jansen/alphalens-reloaded](https://github.com/stefan-jansen/alphalens-reloaded) | Python | Predictive-power analysis of alpha factors |
+| [pmorissette/ffn](https://github.com/pmorissette/ffn) | Python | Financial functions and performance statistics |
+| [skfolio/skfolio](https://github.com/skfolio/skfolio) | Python | scikit-learn style portfolio optimisation and risk models |
+| [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | Python | Stanford multi-period portfolio optimisation and backtests |
+
+## Systematic trading frameworks
+| Project | Language | What it is for |
+|---|---|---|
+| [pst-group/pysystemtrade](https://github.com/pst-group/pysystemtrade) | Python | Rob Carver's systematic futures trading framework |
+| [stefan-jansen/zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) | Python | Maintained fork of Quantopian's Zipline engine |
+| [pmorissette/bt](https://github.com/pmorissette/bt) | Python | Flexible tree-based portfolio strategy backtests |
+| [edtechre/pybroker](https://github.com/edtechre/pybroker) | Python | ML trading with walk-forward analysis |
+| [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs) | Rust | Event-driven live trading and backtesting |
+| [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | Python | Same code for backtesting and live trading |
+
+## Technical analysis
+| Project | Language | What it is for |
+|---|---|---|
+| [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) | C | Reference technical-analysis core library |
+| [TA-Lib/ta-lib-python](https://github.com/TA-Lib/ta-lib-python) | Python | Python bindings for TA-Lib |
+| [ta4j/ta4j](https://github.com/ta4j/ta4j) | Java | Technical analysis for the JVM |
+| [cinar/indicator](https://github.com/cinar/indicator) | Go | Indicators and backtesting in Go |
+| [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet) | C# | Indicators for .NET |
+
+## Options
+| Project | Language | What it is for |
+|---|---|---|
+| [ArturSepp/StochVolModels](https://github.com/ArturSepp/StochVolModels) | Python | Stochastic-volatility option pricing |
+| [goldspanlabs/optopsy](https://github.com/goldspanlabs/optopsy) | Python | Options strategy research and backtests |
+| [rgaveiga/optionlab](https://github.com/rgaveiga/optionlab) | Python | Evaluating multi-leg option strategies |
+| [brndnmtthws/thetagang](https://github.com/brndnmtthws/thetagang) | Python | Automated options wheel on Interactive Brokers |
+
+## Visualisation & dashboards
+| Project | Language | What it is for |
+|---|---|---|
+| [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | TypeScript | High-performance financial charts |
+| [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | C++ / TS | Streaming analytics grid used on trading desks |
+| [plotly/dash](https://github.com/plotly/dash) | Python | Analytical web apps in pure Python |
+| [bqplot/bqplot](https://github.com/bqplot/bqplot) | Python | Interactive plotting for Jupyter |
+| [man-group/dtale](https://github.com/man-group/dtale) | Python | Visual exploration of pandas DataFrames |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
