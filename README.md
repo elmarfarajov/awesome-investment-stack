@@ -8,6 +8,7 @@ maintained and widely used in industry or research.
 - [Research platforms](#research-platforms)
 - [Backtesting & portfolio construction](#backtesting--portfolio-construction)
 - [Risk, pricing & data](#risk-pricing--data)
+- [Execution & market access](#execution--market-access)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -32,6 +33,17 @@ maintained and widely used in industry or research.
 | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) | Python | Performance and risk tear sheets |
 | [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | Transparent financial-statement analysis |
 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | Multi | Unified API across 100+ exchanges |
+
+## Execution & market access
+| Project | Language | What it is for |
+|---|---|---|
+| [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | Python | Interactive Brokers API, async successor to ib_insync |
+| [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | Python | Official Alpaca trading and market-data SDK |
+| [alexgolec/schwab-py](https://github.com/alexgolec/schwab-py) | Python | Charles Schwab brokerage API client |
+| [quickfix-j/quickfixj](https://github.com/quickfix-j/quickfixj) | Java | Full FIX protocol messaging engine |
+| [exchange-core/exchange-core](https://github.com/exchange-core/exchange-core) | Java | Low-latency order matching engine (LMAX Disruptor) |
+| [chronoxor/CppTrader](https://github.com/chronoxor/CppTrader) | C++ | Ultra-fast matching engine and order book components |
+| [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | Rust / Python | HFT backtesting with queue position and latency |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
