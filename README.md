@@ -17,6 +17,7 @@ maintained and widely used in industry or research.
 - [Systematic trading frameworks](#systematic-trading-frameworks)
 - [Technical analysis](#technical-analysis)
 - [Options](#options)
+- [Visualisation & dashboards](#visualisation--dashboards)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -129,6 +130,15 @@ maintained and widely used in industry or research.
 | [goldspanlabs/optopsy](https://github.com/goldspanlabs/optopsy) | Python | Options strategy research and backtests |
 | [rgaveiga/optionlab](https://github.com/rgaveiga/optionlab) | Python | Evaluating multi-leg option strategies |
 | [brndnmtthws/thetagang](https://github.com/brndnmtthws/thetagang) | Python | Automated options wheel on Interactive Brokers |
+
+## Visualisation & dashboards
+| Project | Language | What it is for |
+|---|---|---|
+| [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | TypeScript | High-performance financial charts |
+| [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | C++ / TS | Streaming analytics grid used on trading desks |
+| [plotly/dash](https://github.com/plotly/dash) | Python | Analytical web apps in pure Python |
+| [bqplot/bqplot](https://github.com/bqplot/bqplot) | Python | Interactive plotting for Jupyter |
+| [man-group/dtale](https://github.com/man-group/dtale) | Python | Visual exploration of pandas DataFrames |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
