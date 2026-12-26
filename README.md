@@ -14,6 +14,7 @@ maintained and widely used in industry or research.
 - [Market data & storage](#market-data--storage)
 - [Derivatives & fixed income](#derivatives--fixed-income)
 - [Portfolio analytics & performance](#portfolio-analytics--performance)
+- [Systematic trading frameworks](#systematic-trading-frameworks)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -99,6 +100,16 @@ maintained and widely used in industry or research.
 | [pmorissette/ffn](https://github.com/pmorissette/ffn) | Python | Financial functions and performance statistics |
 | [skfolio/skfolio](https://github.com/skfolio/skfolio) | Python | scikit-learn style portfolio optimisation and risk models |
 | [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | Python | Stanford multi-period portfolio optimisation and backtests |
+
+## Systematic trading frameworks
+| Project | Language | What it is for |
+|---|---|---|
+| [pst-group/pysystemtrade](https://github.com/pst-group/pysystemtrade) | Python | Rob Carver's systematic futures trading framework |
+| [stefan-jansen/zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) | Python | Maintained fork of Quantopian's Zipline engine |
+| [pmorissette/bt](https://github.com/pmorissette/bt) | Python | Flexible tree-based portfolio strategy backtests |
+| [edtechre/pybroker](https://github.com/edtechre/pybroker) | Python | ML trading with walk-forward analysis |
+| [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs) | Rust | Event-driven live trading and backtesting |
+| [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | Python | Same code for backtesting and live trading |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
