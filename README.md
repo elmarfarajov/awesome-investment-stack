@@ -21,6 +21,7 @@ maintained and widely used in industry or research.
 - [LLM agents for finance](#llm-agents-for-finance)
 - [Reinforcement learning](#reinforcement-learning)
 - [Market data APIs](#market-data-apis)
+- [Crypto trading](#crypto-trading)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -169,6 +170,14 @@ maintained and widely used in industry or research.
 | [pydata/pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED, Fama-French, World Bank and more |
 | [JerBouma/FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | 300k+ equities, ETFs, funds and indices |
 | [binance/binance-public-data](https://github.com/binance/binance-public-data) | Python | Official Binance historical data |
+
+## Crypto trading
+| Project | Language | What it is for |
+|---|---|---|
+| [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | Python | Most popular open-source crypto trading bot |
+| [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | Python | Market-making and arbitrage bots |
+| [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | Python | Crypto strategy research and live trading |
+| [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | Go | Multi-exchange crypto trading framework |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
