@@ -1,5 +1,7 @@
 # Awesome Investment Stack
 
+[![Check links](https://github.com/elmarfarajov/awesome-investment-stack/actions/workflows/links.yml/badge.svg)](https://github.com/elmarfarajov/awesome-investment-stack/actions/workflows/links.yml)
+
 A curated, opinionated list of professional open-source tools for quantitative investing,
 grouped by the stage of the investment process they serve. Every entry is actively
 maintained and widely used in industry or research.
@@ -187,6 +189,9 @@ maintained and widely used in industry or research.
 | [finos/legend-engine](https://github.com/finos/legend-engine) | Java | Goldman Sachs Legend data-modelling engine |
 | [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy) | Python | Convex optimisation modelling language |
 | [hosseinmoein/DataFrame](https://github.com/hosseinmoein/DataFrame) | C++ | High-performance C++ DataFrame for financial analysis |
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria.
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
