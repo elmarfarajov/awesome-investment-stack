@@ -22,6 +22,7 @@ maintained and widely used in industry or research.
 - [Reinforcement learning](#reinforcement-learning)
 - [Market data APIs](#market-data-apis)
 - [Crypto trading](#crypto-trading)
+- [Standards & infrastructure](#standards--infrastructure)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -178,6 +179,14 @@ maintained and widely used in industry or research.
 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | Python | Market-making and arbitrage bots |
 | [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | Python | Crypto strategy research and live trading |
 | [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | Go | Multi-exchange crypto trading framework |
+
+## Standards & infrastructure
+| Project | Language | What it is for |
+|---|---|---|
+| [finos/common-domain-model](https://github.com/finos/common-domain-model) | Rosetta / Java | ISDA Common Domain Model for trade lifecycle |
+| [finos/legend-engine](https://github.com/finos/legend-engine) | Java | Goldman Sachs Legend data-modelling engine |
+| [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy) | Python | Convex optimisation modelling language |
+| [hosseinmoein/DataFrame](https://github.com/hosseinmoein/DataFrame) | C++ | High-performance C++ DataFrame for financial analysis |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
