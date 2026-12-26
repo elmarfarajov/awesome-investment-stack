@@ -18,6 +18,7 @@ maintained and widely used in industry or research.
 - [Technical analysis](#technical-analysis)
 - [Options](#options)
 - [Visualisation & dashboards](#visualisation--dashboards)
+- [LLM agents for finance](#llm-agents-for-finance)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -139,6 +140,15 @@ maintained and widely used in industry or research.
 | [plotly/dash](https://github.com/plotly/dash) | Python | Analytical web apps in pure Python |
 | [bqplot/bqplot](https://github.com/bqplot/bqplot) | Python | Interactive plotting for Jupyter |
 | [man-group/dtale](https://github.com/man-group/dtale) | Python | Visual exploration of pandas DataFrames |
+
+## LLM agents for finance
+| Project | Language | What it is for |
+|---|---|---|
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Python | Multi-agent LLM trading research framework |
+| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | Python | Automated factor and model research on top of qlib |
+| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | Python | Open-source financial LLMs |
+| [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | Python | LLM agent platform for financial analysis |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | Python | Educational multi-agent investment committee |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
