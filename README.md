@@ -19,6 +19,7 @@ maintained and widely used in industry or research.
 - [Options](#options)
 - [Visualisation & dashboards](#visualisation--dashboards)
 - [LLM agents for finance](#llm-agents-for-finance)
+- [Reinforcement learning](#reinforcement-learning)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -149,6 +150,14 @@ maintained and widely used in industry or research.
 | [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | Python | Open-source financial LLMs |
 | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | Python | LLM agent platform for financial analysis |
 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | Python | Educational multi-agent investment committee |
+
+## Reinforcement learning
+| Project | Language | What it is for |
+|---|---|---|
+| [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Python | Deep RL for trading and allocation |
+| [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta) | Python | Market environments and benchmarks for FinRL |
+| [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL) | Python | Scalable RL algorithms used by FinRL |
+| [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | Python | Composable RL trading environments |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
