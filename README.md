@@ -18,6 +18,11 @@ maintained and widely used in industry or research.
 - [Technical analysis](#technical-analysis)
 - [Options](#options)
 - [Visualisation & dashboards](#visualisation--dashboards)
+- [LLM agents for finance](#llm-agents-for-finance)
+- [Reinforcement learning](#reinforcement-learning)
+- [Market data APIs](#market-data-apis)
+- [Crypto trading](#crypto-trading)
+- [Standards & infrastructure](#standards--infrastructure)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -139,6 +144,49 @@ maintained and widely used in industry or research.
 | [plotly/dash](https://github.com/plotly/dash) | Python | Analytical web apps in pure Python |
 | [bqplot/bqplot](https://github.com/bqplot/bqplot) | Python | Interactive plotting for Jupyter |
 | [man-group/dtale](https://github.com/man-group/dtale) | Python | Visual exploration of pandas DataFrames |
+
+## LLM agents for finance
+| Project | Language | What it is for |
+|---|---|---|
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Python | Multi-agent LLM trading research framework |
+| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | Python | Automated factor and model research on top of qlib |
+| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | Python | Open-source financial LLMs |
+| [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | Python | LLM agent platform for financial analysis |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | Python | Educational multi-agent investment committee |
+
+## Reinforcement learning
+| Project | Language | What it is for |
+|---|---|---|
+| [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Python | Deep RL for trading and allocation |
+| [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta) | Python | Market environments and benchmarks for FinRL |
+| [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL) | Python | Scalable RL algorithms used by FinRL |
+| [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | Python | Composable RL trading environments |
+
+## Market data APIs
+| Project | Language | What it is for |
+|---|---|---|
+| [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) | Python | Yahoo Finance prices and fundamentals |
+| [massive-com/client-python](https://github.com/massive-com/client-python) | Python | Official Polygon.io (Massive) client |
+| [Nasdaq/data-link-python](https://github.com/Nasdaq/data-link-python) | Python | Official Nasdaq Data Link (Quandl) client |
+| [pydata/pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED, Fama-French, World Bank and more |
+| [JerBouma/FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | 300k+ equities, ETFs, funds and indices |
+| [binance/binance-public-data](https://github.com/binance/binance-public-data) | Python | Official Binance historical data |
+
+## Crypto trading
+| Project | Language | What it is for |
+|---|---|---|
+| [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | Python | Most popular open-source crypto trading bot |
+| [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | Python | Market-making and arbitrage bots |
+| [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | Python | Crypto strategy research and live trading |
+| [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | Go | Multi-exchange crypto trading framework |
+
+## Standards & infrastructure
+| Project | Language | What it is for |
+|---|---|---|
+| [finos/common-domain-model](https://github.com/finos/common-domain-model) | Rosetta / Java | ISDA Common Domain Model for trade lifecycle |
+| [finos/legend-engine](https://github.com/finos/legend-engine) | Java | Goldman Sachs Legend data-modelling engine |
+| [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy) | Python | Convex optimisation modelling language |
+| [hosseinmoein/DataFrame](https://github.com/hosseinmoein/DataFrame) | C++ | High-performance C++ DataFrame for financial analysis |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
