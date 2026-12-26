@@ -10,6 +10,7 @@ maintained and widely used in industry or research.
 - [Risk, pricing & data](#risk-pricing--data)
 - [Execution & market access](#execution--market-access)
 - [Forecasting & machine learning](#forecasting--machine-learning)
+- [Econometrics & causal inference](#econometrics--causal-inference)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -55,6 +56,16 @@ maintained and widely used in industry or research.
 | [sktime/sktime](https://github.com/sktime/sktime) | Python | scikit-learn style time-series ML |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | Python | Google's time-series foundation model |
 | [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | Python | Amazon's pretrained forecasting models |
+
+## Econometrics & causal inference
+| Project | Language | What it is for |
+|---|---|---|
+| [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | Python | Regression, time-series and econometric models |
+| [bashtage/arch](https://github.com/bashtage/arch) | Python | GARCH-family volatility models and unit-root tests |
+| [bashtage/linearmodels](https://github.com/bashtage/linearmodels) | Python | Panel models, IV and Fama-MacBeth asset pricing |
+| [py-why/EconML](https://github.com/py-why/EconML) | Python | Heterogeneous treatment effects with ML |
+| [py-why/dowhy](https://github.com/py-why/dowhy) | Python | End-to-end causal inference |
+| [QuantEcon/QuantEcon.py](https://github.com/QuantEcon/QuantEcon.py) | Python | Quantitative economics toolkit |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
