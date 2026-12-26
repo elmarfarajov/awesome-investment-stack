@@ -9,6 +9,7 @@ maintained and widely used in industry or research.
 - [Backtesting & portfolio construction](#backtesting--portfolio-construction)
 - [Risk, pricing & data](#risk-pricing--data)
 - [Execution & market access](#execution--market-access)
+- [Forecasting & machine learning](#forecasting--machine-learning)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -44,6 +45,16 @@ maintained and widely used in industry or research.
 | [exchange-core/exchange-core](https://github.com/exchange-core/exchange-core) | Java | Low-latency order matching engine (LMAX Disruptor) |
 | [chronoxor/CppTrader](https://github.com/chronoxor/CppTrader) | C++ | Ultra-fast matching engine and order book components |
 | [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | Rust / Python | HFT backtesting with queue position and latency |
+
+## Forecasting & machine learning
+| Project | Language | What it is for |
+|---|---|---|
+| [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | Python | Fast ARIMA, ETS and other statistical forecasters |
+| [Nixtla/neuralforecast](https://github.com/Nixtla/neuralforecast) | Python | Neural forecasting models (NHITS, TFT, ...) |
+| [unit8co/darts](https://github.com/unit8co/darts) | Python | Unified API for classical and deep forecasting |
+| [sktime/sktime](https://github.com/sktime/sktime) | Python | scikit-learn style time-series ML |
+| [google-research/timesfm](https://github.com/google-research/timesfm) | Python | Google's time-series foundation model |
+| [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | Python | Amazon's pretrained forecasting models |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
