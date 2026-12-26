@@ -11,6 +11,7 @@ maintained and widely used in industry or research.
 - [Execution & market access](#execution--market-access)
 - [Forecasting & machine learning](#forecasting--machine-learning)
 - [Econometrics & causal inference](#econometrics--causal-inference)
+- [Market data & storage](#market-data--storage)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -66,6 +67,16 @@ maintained and widely used in industry or research.
 | [py-why/EconML](https://github.com/py-why/EconML) | Python | Heterogeneous treatment effects with ML |
 | [py-why/dowhy](https://github.com/py-why/dowhy) | Python | End-to-end causal inference |
 | [QuantEcon/QuantEcon.py](https://github.com/QuantEcon/QuantEcon.py) | Python | Quantitative economics toolkit |
+
+## Market data & storage
+| Project | Language | What it is for |
+|---|---|---|
+| [man-group/ArcticDB](https://github.com/man-group/ArcticDB) | C++ / Python | Serverless DataFrame database for tick and bar data |
+| [timescale/timescaledb](https://github.com/timescale/timescaledb) | C | PostgreSQL time-series extension |
+| [questdb/questdb](https://github.com/questdb/questdb) | Java | High-performance time-series database |
+| [databento/databento-python](https://github.com/databento/databento-python) | Python | Institutional-grade tick data client |
+| [mortada/fredapi](https://github.com/mortada/fredapi) | Python | Federal Reserve FRED macro data |
+| [gerrymanoim/exchange_calendars](https://github.com/gerrymanoim/exchange_calendars) | Python | Trading calendars for 50+ exchanges |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
