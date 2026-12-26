@@ -13,6 +13,7 @@ maintained and widely used in industry or research.
 - [Econometrics & causal inference](#econometrics--causal-inference)
 - [Market data & storage](#market-data--storage)
 - [Derivatives & fixed income](#derivatives--fixed-income)
+- [Portfolio analytics & performance](#portfolio-analytics--performance)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -88,6 +89,16 @@ maintained and widely used in industry or research.
 | [OpenSourceRisk/Engine](https://github.com/OpenSourceRisk/Engine) | C++ | ORE: XVA, VaR and exposure on top of QuantLib |
 | [google/tf-quant-finance](https://github.com/google/tf-quant-finance) | Python | GPU-accelerated pricing, Monte Carlo and PDEs |
 | [vollib/py_vollib](https://github.com/vollib/py_vollib) | Python | Black-Scholes implied volatility and Greeks |
+
+## Portfolio analytics & performance
+| Project | Language | What it is for |
+|---|---|---|
+| [stefan-jansen/pyfolio-reloaded](https://github.com/stefan-jansen/pyfolio-reloaded) | Python | Portfolio performance and risk tear sheets |
+| [stefan-jansen/empyrical-reloaded](https://github.com/stefan-jansen/empyrical-reloaded) | Python | Sharpe, drawdown and other risk/return metrics |
+| [stefan-jansen/alphalens-reloaded](https://github.com/stefan-jansen/alphalens-reloaded) | Python | Predictive-power analysis of alpha factors |
+| [pmorissette/ffn](https://github.com/pmorissette/ffn) | Python | Financial functions and performance statistics |
+| [skfolio/skfolio](https://github.com/skfolio/skfolio) | Python | scikit-learn style portfolio optimisation and risk models |
+| [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | Python | Stanford multi-period portfolio optimisation and backtests |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
