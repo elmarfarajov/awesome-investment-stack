@@ -15,6 +15,7 @@ maintained and widely used in industry or research.
 - [Derivatives & fixed income](#derivatives--fixed-income)
 - [Portfolio analytics & performance](#portfolio-analytics--performance)
 - [Systematic trading frameworks](#systematic-trading-frameworks)
+- [Technical analysis](#technical-analysis)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -110,6 +111,15 @@ maintained and widely used in industry or research.
 | [edtechre/pybroker](https://github.com/edtechre/pybroker) | Python | ML trading with walk-forward analysis |
 | [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs) | Rust | Event-driven live trading and backtesting |
 | [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | Python | Same code for backtesting and live trading |
+
+## Technical analysis
+| Project | Language | What it is for |
+|---|---|---|
+| [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) | C | Reference technical-analysis core library |
+| [TA-Lib/ta-lib-python](https://github.com/TA-Lib/ta-lib-python) | Python | Python bindings for TA-Lib |
+| [ta4j/ta4j](https://github.com/ta4j/ta4j) | Java | Technical analysis for the JVM |
+| [cinar/indicator](https://github.com/cinar/indicator) | Go | Indicators and backtesting in Go |
+| [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet) | C# | Indicators for .NET |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
