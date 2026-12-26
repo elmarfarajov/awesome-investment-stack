@@ -8,6 +8,11 @@ maintained and widely used in industry or research.
 - [Research platforms](#research-platforms)
 - [Backtesting & portfolio construction](#backtesting--portfolio-construction)
 - [Risk, pricing & data](#risk-pricing--data)
+- [Execution & market access](#execution--market-access)
+- [Forecasting & machine learning](#forecasting--machine-learning)
+- [Econometrics & causal inference](#econometrics--causal-inference)
+- [Market data & storage](#market-data--storage)
+- [Derivatives & fixed income](#derivatives--fixed-income)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -32,6 +37,57 @@ maintained and widely used in industry or research.
 | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) | Python | Performance and risk tear sheets |
 | [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | Transparent financial-statement analysis |
 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | Multi | Unified API across 100+ exchanges |
+
+## Execution & market access
+| Project | Language | What it is for |
+|---|---|---|
+| [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | Python | Interactive Brokers API, async successor to ib_insync |
+| [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | Python | Official Alpaca trading and market-data SDK |
+| [alexgolec/schwab-py](https://github.com/alexgolec/schwab-py) | Python | Charles Schwab brokerage API client |
+| [quickfix-j/quickfixj](https://github.com/quickfix-j/quickfixj) | Java | Full FIX protocol messaging engine |
+| [exchange-core/exchange-core](https://github.com/exchange-core/exchange-core) | Java | Low-latency order matching engine (LMAX Disruptor) |
+| [chronoxor/CppTrader](https://github.com/chronoxor/CppTrader) | C++ | Ultra-fast matching engine and order book components |
+| [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | Rust / Python | HFT backtesting with queue position and latency |
+
+## Forecasting & machine learning
+| Project | Language | What it is for |
+|---|---|---|
+| [Nixtla/statsforecast](https://github.com/Nixtla/statsforecast) | Python | Fast ARIMA, ETS and other statistical forecasters |
+| [Nixtla/neuralforecast](https://github.com/Nixtla/neuralforecast) | Python | Neural forecasting models (NHITS, TFT, ...) |
+| [unit8co/darts](https://github.com/unit8co/darts) | Python | Unified API for classical and deep forecasting |
+| [sktime/sktime](https://github.com/sktime/sktime) | Python | scikit-learn style time-series ML |
+| [google-research/timesfm](https://github.com/google-research/timesfm) | Python | Google's time-series foundation model |
+| [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | Python | Amazon's pretrained forecasting models |
+
+## Econometrics & causal inference
+| Project | Language | What it is for |
+|---|---|---|
+| [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels) | Python | Regression, time-series and econometric models |
+| [bashtage/arch](https://github.com/bashtage/arch) | Python | GARCH-family volatility models and unit-root tests |
+| [bashtage/linearmodels](https://github.com/bashtage/linearmodels) | Python | Panel models, IV and Fama-MacBeth asset pricing |
+| [py-why/EconML](https://github.com/py-why/EconML) | Python | Heterogeneous treatment effects with ML |
+| [py-why/dowhy](https://github.com/py-why/dowhy) | Python | End-to-end causal inference |
+| [QuantEcon/QuantEcon.py](https://github.com/QuantEcon/QuantEcon.py) | Python | Quantitative economics toolkit |
+
+## Market data & storage
+| Project | Language | What it is for |
+|---|---|---|
+| [man-group/ArcticDB](https://github.com/man-group/ArcticDB) | C++ / Python | Serverless DataFrame database for tick and bar data |
+| [timescale/timescaledb](https://github.com/timescale/timescaledb) | C | PostgreSQL time-series extension |
+| [questdb/questdb](https://github.com/questdb/questdb) | Java | High-performance time-series database |
+| [databento/databento-python](https://github.com/databento/databento-python) | Python | Institutional-grade tick data client |
+| [mortada/fredapi](https://github.com/mortada/fredapi) | Python | Federal Reserve FRED macro data |
+| [gerrymanoim/exchange_calendars](https://github.com/gerrymanoim/exchange_calendars) | Python | Trading calendars for 50+ exchanges |
+
+## Derivatives & fixed income
+| Project | Language | What it is for |
+|---|---|---|
+| [attack68/rateslib](https://github.com/attack68/rateslib) | Python | Curves, swaps and bond pricing |
+| [FinancePy-Org/FinancePy](https://github.com/FinancePy-Org/FinancePy) | Python | Pricing and risk for equity, FX, rates and credit |
+| [tradingtechnologies/Strata](https://github.com/tradingtechnologies/Strata) | Java | OpenGamma's market-risk and pricing library |
+| [OpenSourceRisk/Engine](https://github.com/OpenSourceRisk/Engine) | C++ | ORE: XVA, VaR and exposure on top of QuantLib |
+| [google/tf-quant-finance](https://github.com/google/tf-quant-finance) | Python | GPU-accelerated pricing, Monte Carlo and PDEs |
+| [vollib/py_vollib](https://github.com/vollib/py_vollib) | Python | Black-Scholes implied volatility and Greeks |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
