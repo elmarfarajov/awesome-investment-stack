@@ -12,6 +12,7 @@ maintained and widely used in industry or research.
 - [Forecasting & machine learning](#forecasting--machine-learning)
 - [Econometrics & causal inference](#econometrics--causal-inference)
 - [Market data & storage](#market-data--storage)
+- [Derivatives & fixed income](#derivatives--fixed-income)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -77,6 +78,16 @@ maintained and widely used in industry or research.
 | [databento/databento-python](https://github.com/databento/databento-python) | Python | Institutional-grade tick data client |
 | [mortada/fredapi](https://github.com/mortada/fredapi) | Python | Federal Reserve FRED macro data |
 | [gerrymanoim/exchange_calendars](https://github.com/gerrymanoim/exchange_calendars) | Python | Trading calendars for 50+ exchanges |
+
+## Derivatives & fixed income
+| Project | Language | What it is for |
+|---|---|---|
+| [attack68/rateslib](https://github.com/attack68/rateslib) | Python | Curves, swaps and bond pricing |
+| [FinancePy-Org/FinancePy](https://github.com/FinancePy-Org/FinancePy) | Python | Pricing and risk for equity, FX, rates and credit |
+| [tradingtechnologies/Strata](https://github.com/tradingtechnologies/Strata) | Java | OpenGamma's market-risk and pricing library |
+| [OpenSourceRisk/Engine](https://github.com/OpenSourceRisk/Engine) | C++ | ORE: XVA, VaR and exposure on top of QuantLib |
+| [google/tf-quant-finance](https://github.com/google/tf-quant-finance) | Python | GPU-accelerated pricing, Monte Carlo and PDEs |
+| [vollib/py_vollib](https://github.com/vollib/py_vollib) | Python | Black-Scholes implied volatility and Greeks |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
