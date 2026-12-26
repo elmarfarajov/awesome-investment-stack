@@ -20,6 +20,7 @@ maintained and widely used in industry or research.
 - [Visualisation & dashboards](#visualisation--dashboards)
 - [LLM agents for finance](#llm-agents-for-finance)
 - [Reinforcement learning](#reinforcement-learning)
+- [Market data APIs](#market-data-apis)
 
 ## Research platforms
 | Project | Language | What it is for |
@@ -158,6 +159,16 @@ maintained and widely used in industry or research.
 | [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta) | Python | Market environments and benchmarks for FinRL |
 | [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL) | Python | Scalable RL algorithms used by FinRL |
 | [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | Python | Composable RL trading environments |
+
+## Market data APIs
+| Project | Language | What it is for |
+|---|---|---|
+| [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) | Python | Yahoo Finance prices and fundamentals |
+| [massive-com/client-python](https://github.com/massive-com/client-python) | Python | Official Polygon.io (Massive) client |
+| [Nasdaq/data-link-python](https://github.com/Nasdaq/data-link-python) | Python | Official Nasdaq Data Link (Quandl) client |
+| [pydata/pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED, Fama-French, World Bank and more |
+| [JerBouma/FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | 300k+ equities, ETFs, funds and indices |
+| [binance/binance-public-data](https://github.com/binance/binance-public-data) | Python | Official Binance historical data |
 
 ## License
 List content is released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
